@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\KeyGen2009\\Desktop\\tutorial\\norecoil\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{96A3089A-9948-49AE-A22E-EFF8B11F70D9}|norecoil.vcxproj|C:\\Users\\KeyGen2009\\Desktop\\tutorial\\norecoil\\kgbase.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{96A3089A-9948-49AE-A22E-EFF8B11F70D9}|norecoil.vcxproj|solutionrelative:kgbase.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "kgbase.cpp",
+              "DocumentMoniker": "C:\\Users\\KeyGen2009\\Desktop\\tutorial\\norecoil\\kgbase.cpp",
+              "RelativeDocumentMoniker": "kgbase.cpp",
+              "ToolTip": "C:\\Users\\KeyGen2009\\Desktop\\tutorial\\norecoil\\kgbase.cpp",
+              "RelativeToolTip": "kgbase.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-31T20:49:15.798Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
